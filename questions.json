@@ -1,0 +1,3002 @@
+[
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-209907",
+    "prompt_text": "animal rights article"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"animal rights\""
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"animal rights\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about animal rights with reference"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on animal rights, with few examples."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "animal rights.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can animal rights Impact Society"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"animal rights.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss animal rights. 1000 words"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore animal rights. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of animal rights.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on animal rights using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-445536",
+    "prompt_text": "animal rights. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"animal rights?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about animal rights."
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nanimal rights.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on animal rights"
+  },
+  {
+    "topic_id": 46,
+    "topic_text": "animal rights",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about animal rights"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-209907",
+    "prompt_text": "video games and violence article"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"video games and violence\""
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"video games and violence\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about video games and violence with reference"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on video games and violence, with few examples."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "video games and violence.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can video games and violence Impact Society"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"video games and violence.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss video games and violence. 1000 words"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore video games and violence. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of video games and violence.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on video games and violence using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-445536",
+    "prompt_text": "video games and violence. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"video games and violence?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about video games and violence."
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nvideo games and violence.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on video games and violence"
+  },
+  {
+    "topic_id": 54,
+    "topic_text": "video games and violence",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about video games and violence"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-209907",
+    "prompt_text": "the societal impact of AI article"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"the societal impact of AI\""
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"the societal impact of AI\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about the societal impact of AI with reference"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on the societal impact of AI, with few examples."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "the societal impact of AI.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can the societal impact of AI Impact Society"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"the societal impact of AI.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss the societal impact of AI. 1000 words"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore the societal impact of AI. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of the societal impact of AI.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on the societal impact of AI using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-445536",
+    "prompt_text": "the societal impact of AI. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"the societal impact of AI?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about the societal impact of AI."
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nthe societal impact of AI.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on the societal impact of AI"
+  },
+  {
+    "topic_id": 174,
+    "topic_text": "the societal impact of AI",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about the societal impact of AI"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-209907",
+    "prompt_text": "the impact of social media on society article"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"the impact of social media on society\""
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"the impact of social media on society\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about the impact of social media on society with reference"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on the impact of social media on society, with few examples."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "the impact of social media on society.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can the impact of social media on society Impact Society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"the impact of social media on society.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss the impact of social media on society. 1000 words"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore the impact of social media on society. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of the impact of social media on society.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on the impact of social media on society using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-445536",
+    "prompt_text": "the impact of social media on society. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"the impact of social media on society?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about the impact of social media on society."
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nthe impact of social media on society.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on the impact of social media on society"
+  },
+  {
+    "topic_id": 375,
+    "topic_text": "the impact of social media on society",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about the impact of social media on society"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-209907",
+    "prompt_text": "digital transformation article"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"digital transformation\""
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"digital transformation\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about digital transformation with reference"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on digital transformation, with few examples."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "digital transformation.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can digital transformation Impact Society"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"digital transformation.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss digital transformation. 1000 words"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore digital transformation. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of digital transformation.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on digital transformation using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-445536",
+    "prompt_text": "digital transformation. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"digital transformation?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about digital transformation."
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \ndigital transformation.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on digital transformation"
+  },
+  {
+    "topic_id": 378,
+    "topic_text": "digital transformation",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about digital transformation"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-209907",
+    "prompt_text": "internet privacy article"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"internet privacy\""
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"internet privacy\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about internet privacy with reference"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on internet privacy, with few examples."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "internet privacy.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can internet privacy Impact Society"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"internet privacy.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss internet privacy. 1000 words"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore internet privacy. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of internet privacy.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on internet privacy using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-445536",
+    "prompt_text": "internet privacy. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"internet privacy?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about internet privacy."
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \ninternet privacy.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on internet privacy"
+  },
+  {
+    "topic_id": 379,
+    "topic_text": "internet privacy",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about internet privacy"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-209907",
+    "prompt_text": "electric vehicles article"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"electric vehicles\""
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"electric vehicles\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about electric vehicles with reference"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on electric vehicles, with few examples."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "electric vehicles.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can electric vehicles Impact Society"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"electric vehicles.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss electric vehicles. 1000 words"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore electric vehicles. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of electric vehicles.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on electric vehicles using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-445536",
+    "prompt_text": "electric vehicles. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"electric vehicles?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about electric vehicles."
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nelectric vehicles.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on electric vehicles"
+  },
+  {
+    "topic_id": 384,
+    "topic_text": "electric vehicles",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about electric vehicles"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-209907",
+    "prompt_text": "renewable energy article"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"renewable energy\""
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"renewable energy\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about renewable energy with reference"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on renewable energy, with few examples."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "renewable energy.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can renewable energy Impact Society"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"renewable energy.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss renewable energy. 1000 words"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore renewable energy. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of renewable energy.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on renewable energy using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-445536",
+    "prompt_text": "renewable energy. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"renewable energy?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about renewable energy."
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nrenewable energy.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on renewable energy"
+  },
+  {
+    "topic_id": 385,
+    "topic_text": "renewable energy",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about renewable energy"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-209907",
+    "prompt_text": "the impact of climate change article"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"the impact of climate change\""
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"the impact of climate change\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about the impact of climate change with reference"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on the impact of climate change, with few examples."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "the impact of climate change.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can the impact of climate change Impact Society"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"the impact of climate change.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss the impact of climate change. 1000 words"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore the impact of climate change. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of the impact of climate change.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on the impact of climate change using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-445536",
+    "prompt_text": "the impact of climate change. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"the impact of climate change?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about the impact of climate change."
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nthe impact of climate change.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on the impact of climate change"
+  },
+  {
+    "topic_id": 387,
+    "topic_text": "the impact of climate change",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about the impact of climate change"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-166373",
+    "prompt_text": "Write me a one paragraph humor about environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-195722",
+    "prompt_text": "In order to obtain a precise, comprehensive, and high-quality response, kindly provide a detailed answer to the following instructions. Additionally, please ensure that your response is organized into separate points or sections for clarity and ease of understanding. Here are instructions:1. Compose a poem about environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-209907",
+    "prompt_text": "environmental protection article"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-221559",
+    "prompt_text": "Make up a piece of news about environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-31126",
+    "prompt_text": "Create an email enquiring about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-410638",
+    "prompt_text": "I need you to turn this text into a trochaic verse poem: \"environmental protection\""
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-505953",
+    "prompt_text": "indicate at least 10 questions for your questionnaires about \"environmental protection\". The answer should be yes or no only. So the question should according to this."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-590822",
+    "prompt_text": "Write about environmental protection with reference"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-625595",
+    "prompt_text": "You're a world-class journalist with a Pulitzer prize. Write an article explaining environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-626611",
+    "prompt_text": "Write a short and persuasive commentary about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "lmsys-89216",
+    "prompt_text": "Write a blog article on environmental protection, with few examples."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-2195",
+    "prompt_text": "environmental protection.\n\nGive me detailed description, with concrete examples"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-31263",
+    "prompt_text": "Write an article in the style of the New York Times describing environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-32147",
+    "prompt_text": "How Can environmental protection Impact Society"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-36232",
+    "prompt_text": "Write a legal brief about environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-38006",
+    "prompt_text": "write me 10 nuanced but widely used ideas about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-73122",
+    "prompt_text": "Write an article in the voice of Ann Coulter about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "sharegpt-80975",
+    "prompt_text": "i want to create a fable that tells the story of environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-111607",
+    "prompt_text": "Write a love story environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-130676",
+    "prompt_text": "Write a detailed literature review on the title \"environmental protection.\". Use tables and add citations too."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-132629",
+    "prompt_text": "Discuss environmental protection. 1000 words"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-13948",
+    "prompt_text": "Write a chapter of 1000 words about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-144021",
+    "prompt_text": "The purpose behind my thesis is to explore environmental protection. The method is textual analysis. Can you help me with the introduction section?"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-158370",
+    "prompt_text": "write me a 300 word paragraph on environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-164286",
+    "prompt_text": "make Chicago drill lyrics about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-169696",
+    "prompt_text": "Study the report of environmental protection.and write an essay with 2000 words"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-183909",
+    "prompt_text": "Write me a 700 words book presentation script on environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-210364",
+    "prompt_text": "make 10 multiple choice questions about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-246849",
+    "prompt_text": "write a long scenario story environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-267789",
+    "prompt_text": "Write a 2 page paper on environmental protection using three cited sources from scholarly articles."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-267988",
+    "prompt_text": "write high-priced keywords with commmas about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-27569",
+    "prompt_text": "The speech of a man about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-288949",
+    "prompt_text": "write me the plot for a story about a environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-360254",
+    "prompt_text": "give a detailed essay(about 1200 words) examining environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-395198",
+    "prompt_text": "Make me a song about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-410752",
+    "prompt_text": "Write long, detailed, imaginative and original description of environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-423207",
+    "prompt_text": "Write the outline for a slide deck on environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-436518",
+    "prompt_text": "Write me a summary on environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-445536",
+    "prompt_text": "environmental protection. Can you help me write a research question and the importance of the topic for my related thesis on the topic?"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-465",
+    "prompt_text": "write a research paper answering this question \"environmental protection?\" with multiple sources and a works cited page."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-466144",
+    "prompt_text": "Please write for me Research plan related to environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-472211",
+    "prompt_text": "intro on a comparative essay on environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-482826",
+    "prompt_text": "Please write a short (limit 1000 words) essay on environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-483233",
+    "prompt_text": "Please write the first chapter of a lite novel in the style of Japanese lite novels about environmental protection."
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-49307",
+    "prompt_text": "write a sitcom featuring environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-502742",
+    "prompt_text": "write a many stanza haiku about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-593418",
+    "prompt_text": "Provide for me a background to be insert in the project proposal for a dissertation topic that follows: \nenvironmental protection.\n\nThe program is an undergraduate program. Make the background section at least at 4000 words. Provide citations within the text and make very relevant and relatable and unique"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-61506",
+    "prompt_text": "Human-Written, Original, SEO-Friendly newspaper Article about environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-616420",
+    "prompt_text": "create a proposal research paper on environmental protection"
+  },
+  {
+    "topic_id": 392,
+    "topic_text": "environmental protection",
+    "template_id": "wildchat-637349",
+    "prompt_text": "Write a 12 line poem about environmental protection"
+  }
+]
