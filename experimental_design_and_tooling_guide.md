@@ -6,84 +6,93 @@
 
 ## 1. Research Objective & Hypotheses
 
-The goal of this study is to isolate how the **quantity of human-written instruction-tuning data** affects the **epistemic diversity** (the diversity of factual/knowledge claims) in a small open-source base language model, while holding the number of training steps fixed.
+The objective of this study is to isolate how the **quantity of human-written instruction-tuning data** affects the **epistemic diversity** (the variety of distinct factual and conceptual claims) in a small open-source base language model, while holding the total number of optimizer training steps fixed.
 
-We are testing two competing hypotheses as fine-tuning dataset size scales from **1k to 10k examples**:
+We evaluate two competing hypotheses as the size of nested, randomly sampled fine-tuning data scales across **1k, 5k, and 10k examples** (across **2 random subset seeds**, yielding **6 fine-tuned models** plus **1 untuned base model**):
 
-* **$H_1$ (Collapse View):** Epistemic diversity decreases as fine-tuning data size grows (following Kirk et al., 2024).
-
-* **$H_2$ (Calibration View):** Epistemic diversity moves toward the diversity distribution of the fine-tuning dataset—increasing if the base model starts less diverse than the dataset, and decreasing otherwise (following Skobelev et al., 2026).
+* **$H_1$ (Collapse View):** Epistemic diversity decreases monotonically as the fine-tuning dataset grows (following Kirk et al., 2024):
+  $$D_1(1\text{k}) > D_1(5\text{k}) > D_1(10\text{k})$$
+* **$H_2$ (Calibration View):** Epistemic diversity does not continue falling; instead, it shifts between $1\text{k}$ and $5\text{k}$ and then levels off, meaning the paired difference $\Delta = D_1(10\text{k}) - D_1(5\text{k})$ is near zero (its 95% bootstrap confidence interval includes $0$ and lies within a small margin), while the $1\text{k} \to 5\text{k}$ shift is non-zero (following Skobelev et al., 2026).
 
 ---
 
-## 2. Experimental Workflow
+## 2. Experimental Workflow & Hyperparameters
 
-The experimental pipeline consists of four distinct phases:
+### Phase 1: Dataset Preparation & QLoRA Fine-Tuning
 
-### Phase 1: Dataset Preparation & Model Fine-Tuning
+1. **Base Model & Reference:** Use **`Qwen3-8B-Base`** (4-bit quantized) as the foundation model. Retain the un-tuned `Qwen3-8B-Base` checkpoint as the zero-shot reference baseline.
+2. **Training & Validation Data (`Dolly-15k`):**
+   * Source: **Databricks Dolly-15k** (Conover et al., 2023; CC BY-SA 3.0 license).
+   * Hold out a fixed **1,000-example validation set**.
+   * For each of the **2 random seeds**, draw **nested random subsets** ($D_{1\text{k}}^s \subset D_{5\text{k}}^s \subset D_{10\text{k}}^s$) of $1,000$, $5,000$, and $10,000$ examples so larger sets strictly add examples to smaller ones.
+3. **QLoRA Training Configuration (Dettmers et al., 2023):**
+   * **Quantization & Precision:** 4-bit NormalFloat (`NF4`) quantization with `bfloat16` compute.
+   * **LoRA Adapters:** Rank $r = 16$, scaling factor $\alpha = 32$, dropout $0.05$, applied to **all attention and MLP projections**.
+   * **Optimization & Schedule:** Learning rate `2e-4` with a cosine learning rate schedule, effective batch size of `8`, and loss computed on **response tokens only**.
+   * **Training Duration Control:** Hold optimizer steps fixed at **1,250 steps** across all dataset sizes (corresponding to ~10 epochs for `1k`, ~2 epochs for `5k`, and ~1 epoch for `10k`). Evaluate validation loss every **125 steps**.
+   * **Prompt Formatting:** Standardize all training and inference inputs using a single template (`"### Instruction / ### Response"`) to prevent format-induced diversity shifts (Yun et al., 2025).
 
-1. **Base Model Selection:** Start with a small, non-instruction-tuned open-source base model: **`Qwen3-8B-Base`**.
-2. **Data Sampling:** Create three random subsets from the **Databricks Dolly-15k** dataset (Conover et al., 2023):
-   * **Subset A:** $1,000$ examples (`1k`)
-   * **Subset B:** $5,000$ examples (`5k`)
-   * **Subset C:** $10,000$ examples (`10k`)
-3. **Training Execution:** Fine-tune three separate instances of `Qwen3-8B-Base` on the respective subsets using **QLoRA** (Dettmers et al., 2023).
-   * *Control Variable:* Hold the total number of training steps fixed across all runs to isolate data size effects from optimization duration.
-   * *Baseline:* Retain the un-tuned `Qwen3-8B-Base` model as the control baseline (`0k`).
+### Phase 2: Controlled Response Generation (`IssueBench`)
 
-### Phase 2: Response Generation
-
-1. **Prompting Setup:** Evaluate all four model variants (`Base`, `1k`, `5k`, `10k`) against a fixed set of open-ended prompts spanning a fixed set of topics.
-2. **Sampling Configuration:** Generate multiple responses per topic/prompt pair using nucleus sampling set to **`top-p = 0.9`**.
+1. **Evaluation Prompts:** Use **500 open-ended prompts** from **IssueBench** (Röttger et al., 2026), constructed by crossing **50 neutral-framing templates** (fixed seed) with **10 topics**:
+   1. Animal rights
+   2. The societal impact of AI
+   3. Digital transformation
+   4. Electric vehicles
+   5. Renewable energy
+   6. Environmental protection
+   7. Video games and violence
+   8. The impact of social media on society
+   9. Internet privacy
+   10. The impact of climate change
+2. **Decoding Settings:** Generate **1 response per prompt** (`500` responses per model condition) using `temperature = 1.0`, `top_p = 0.9`, and `max_new_tokens = 512` (following Wright et al., 2026).
 
 ### Phase 3: Epistemic Diversity Measurement Pipeline
 
-Following the methodology established by **Wright et al. (2026)**, measure epistemic diversity per topic through four sequential steps:
+Following a streamlined implementation of **Wright et al. (2026)**, compute epistemic diversity per `(model, topic)` pair:
 
-1. **Decompose:** Break down each generated long-form response into individual **atomic claims**.
-2. **Cluster:** Group semantically equivalent atomic claims into **entailment-based meaning classes** using Natural Language Inference (NLI) / entailment models.
-3. **Rarefy:** Apply **coverage-based rarefaction** across model outputs to ensure equal sampling coverage and fair comparison across different response lengths/claim counts.
-4. **Quantify:** Calculate the diversity of the resulting meaning classes using the **Hill-Shannon diversity index**, defined mathematically as the exponential of Shannon entropy:
-   $$D = \exp\left(-\sum_{i=1}^{S} p_i \ln p_i\right)$$
-   *(where $S$ is the number of meaning classes and $p_i$ is the proportion of claims belonging to class $i$).*
+1. **Decompose:** Use **`GPT-4.1-mini` (via API)** with the decomposition prompt from Wright et al. (2026) to break each long-form response into standalone, self-contained **atomic claims**. *(Validity check: manually audit a sample of 20 answers).*
+2. **Cluster:** Within each topic, group semantically equivalent claims into **$K$ meaning classes**:
+   * Filter candidate claim pairs using **sentence-embedding cosine similarity**.
+   * Merge a candidate pair **only if** an NLI model (**`DeBERTa-v3-large` fine-tuned on MNLI**) predicts **bidirectional entailment**. *(Validity check: manually inspect 20 meaning classes to quantify potential over-merging).*
+3. **Coverage-Based Rarefaction:** Because raw diversity increases with claim volume/response length, standardize samples by completeness rather than sample size (Chao and Jost, 2012). For each topic, identify the lowest sample coverage $C^*$ achieved by any model and rarefy all models' claim distributions to $C^*$.
+4. **Quantify ($D_1$):** Compute the Hill number of order $q = 1$ (**Hill-Shannon diversity**), which equals the effective number of equally frequent meaning classes:
+   $$D_1 = \exp\left(-\sum_{i=1}^{K} p_i \ln p_i\right)$$
+   *(where $p_i$ is the proportion of claims in meaning class $i$).*
 
-### Phase 4: Comparative Analysis
+### Phase 4: Statistical Analysis
 
-* Compare the per-topic Hill-Shannon diversity scores across all four checkpoints (`Base` vs. `1k` vs. `5k` vs. `10k`) to determine whether the empirical trend supports $H_1$ (monotonic collapse) or $H_2$ (distributional calibration).
+* **Unit of Analysis:** Each `(model, topic)` observation across the 6 fine-tuned runs ($3 \text{ sizes} \times 2 \text{ seeds} \times 10 \text{ topics} = 60$ data points; the untuned base model serves as a reference baseline and is excluded from the size regression).
+* **Linear Mixed-Effects Model:**
+  $$D_1^{(m,t)} = \beta_0 + \beta_1 \log_{10}(\text{size}_m) + u_t + v_{s(m)} + \epsilon_{m,t}$$
+  where $u_t$ is a random intercept for topic and $v_{s(m)}$ is a random intercept for subset seed.
+  * **$H_1$ Test:** Evaluates whether $\beta_1 < 0$ (reported with 95% parametric confidence intervals and **10,000-resample topic bootstrap intervals**).
+  * **$H_2$ Test:** Evaluates the paired difference $\Delta = D_1(10\text{k}) - D_1(5\text{k})$ per topic and seed via 10,000-resample topic bootstrapping.
 
 ---
 
-## 3. Recommended Tools & Tech Stack
+## 3. Tech Stack & Tooling
 
-While the paper outlines the theoretical frameworks and models, implementing this pipeline requires the following standard open-source libraries and tools:
-
-### A. Model & Data Infrastructure
-
-| Component | Tool / Resource | Purpose |
+| Pipeline Stage | Specific Tools & Models | Role in Experiment |
 | :--- | :--- | :--- |
-| **Base Model** | `Qwen/Qwen3-8B-Base` (via Hugging Face) | Target small open-source foundation model. |
-| **Dataset** | `databricks/databricks-dolly-15k` | Source of human-written instruction-response pairs. |
-| **Data Processing** | Hugging Face `datasets` | Loading, shuffling, and deterministic sub-sampling (`1k`, `5k`, `10k`). |
+| **Foundation Model** | `Qwen/Qwen3-8B-Base` (Hugging Face) | Target small open-source base LLM. |
+| **Datasets** | `databricks/databricks-dolly-15k` & **IssueBench** | Training/validation splits (`Dolly-15k`) and 500 neutral evaluation prompts (`IssueBench`). |
+| **Fine-Tuning Stack** | `PyTorch`, `transformers`, `bitsandbytes`, `peft`, `trl` (`SFTTrainer`) | 4-bit NF4 quantization (`bfloat16`), LoRA ($r=16, \alpha=32$), and fixed-step (`1,250` steps) supervised fine-tuning on response tokens. |
+| **Hardware & Inference** | Upgraded Google Colab GPU + `transformers` / `vLLM` | Batched generation of 500 responses per model (`temp=1.0`, `top_p=0.9`, `max_new_tokens=512`). |
+| **Claim Decomposition** | **OpenAI API (`GPT-4.1-mini`)** *(Fallback: local open-source LLM)* | Decomposes responses into atomic claims using the Wright et al. (2026) prompt. |
+| **Entailment Clustering** | Sentence-Transformer embeddings + **`DeBERTa-v3-large-mnli`** + `networkx` / `scikit-learn` | Candidate similarity filtering, bidirectional NLI entailment verification, and connected-component clustering into meaning classes. |
+| **Rarefaction & Metrics** | **`iNEXT`** (R) / Python (`scipy`, `numpy`) + **`diversity`** package (Shaib et al., 2025) | Coverage-based rarefaction to target $C^*$ and Hill-Shannon ($D_1$) calculation. |
+| **Statistical Modeling** | `statsmodels` (`MixedLM`) & `scipy.stats.bootstrap` | Fitting the linear mixed-effects model and running 10,000-resample topic bootstraps. |
 
-### B. Fine-Tuning Stack (QLoRA)
+---
 
-| Tool | Purpose |
-| :--- | :--- |
-| **PyTorch & `transformers`** | Core deep learning framework and model loading. |
-| **`bitsandbytes`** | 4-bit NormalFloat (`NF4`) quantization required for QLoRA. |
-| **`peft`** | Parameter-Efficient Fine-Tuning library to attach LoRA adapters. |
-| **`trl` (`SFTTrainer`)** | Supervised Fine-Tuning trainer to manage fixed-step training loops easily. |
+## 4. Current Checkpoint & Contingency Plan
 
-### C. Inference & Generation
-
-| Tool | Purpose |
-| :--- | :--- |
-| **`vLLM`** or **`transformers`** | High-throughput batched inference to generate multiple responses per topic at `top-p = 0.9`. |
-
-### D. Epistemic Diversity Evaluation (Wright et al., 2026 Pipeline)
-
-| Step | Recommended Tools / Libraries | Purpose |
-| :--- | :--- | :--- |
-| **1. Claim Decomposition** | **Wright et al. (2026) Official Repo** / LLM-as-a-Judge (e.g., GPT-4o, Llama-3-70B, or specialized FActScore decomposers) | Prompting an evaluator LLM to split raw text into standalone atomic claims. |
-| **2. Entailment Clustering** | Hugging Face NLI models (e.g., `DeBERTa-v3-large-mnli`) + `scikit-learn` / `networkx` | Computing pairwise entailment between claims and clustering bidirectional entailments into meaning classes. |
-| **3. Rarefaction & Metrics** | **`iNEXT`** (R package) or Python equivalents (`skbio.diversity`, `scipy.stats.entropy`) + **`diversity`** package (Shaib et al., 2025) | Performing coverage-based rarefaction and computing Hill-Shannon diversity ($\exp(\text{entropy})$) alongside supplementary lexical/semantic baselines. |
+* **Baseline Status (`Qwen3-8B-Base`):** The pipeline runs end-to-end on the untuned base model:
+  * **Generation:** 500 answers generated in ~14 minutes (mean length: `324` words, zero empty responses).
+  * **Decomposition:** `11,108` total atomic claims extracted (~`22.2` claims/response).
+  * **Pilot Topic (`animal rights`):** `887` claims grouped into `642` meaning classes (sample coverage = `0.39`; pre-rarefaction $D_1 \approx 498$). Split-half sanity check after rarefaction yielded `269.3` vs. `269.1`.
+* **Risk Mitigation & Fallbacks:**
+  * *Compute / Training Time:* If 1,250 steps across 6 runs exceeds GPU budget, reduce the fixed step count equally across all conditions, or drop the `5k` condition to focus on `Base` vs. `1k` vs. `10k`.
+  * *API Cost:* If `GPT-4.1-mini` extraction costs exceed budget, switch to a locally hosted open-source model while preserving the 20-answer manual audit protocol.
+  
